@@ -1,0 +1,5 @@
+{
+  "name": "US Port Capacity Planner",
+  "description": "An application to visualize US port capacities and generate AI-powered redirection plans in case of a port shutdown. Select a port to simulate its closure and get an efficient plan to reroute shipments to other operational ports.",
+  "requestFramePermissions": []
+}
